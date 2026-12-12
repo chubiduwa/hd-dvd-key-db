@@ -1,6 +1,9 @@
 # HD DVD titles in KEYDB.cfg
 
-**256/483** (53.0%) HD DVD titles have a key in [KEYDB.cfg](KEYDB.cfg).
+HD DVD titles that have a key in [KEYDB.cfg](KEYDB.cfg):
+- **319/483** (66.0%) on 2026-12-12
+- Previously:
+    - 256/483 (53.0%) on 2016-10-14
 
 The titles are the 483 US releases of AVS Forum's [Complete list of HD DVD titles](https://www.avsforum.com/threads/complete-list-of-hd-dvd-titles-exclusives-in-red.1135903/) (last updated 6/25/12; Dragon's Lair is left out, as it is not encrypted), read from the [Wayback Machine copy of 21 June 2025](https://web.archive.org/web/20250621195354/https://www.avsforum.com/threads/complete-list-of-hd-dvd-titles-exclusives-in-red.1135903/).
 
@@ -15,11 +18,11 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ 12 Monkeys
 - ✅ 16 Blocks (🇪🇺)
 - ✅ 2 Fast 2 Furious
-- ✅ 2001 - A Space Odyssey (🇺🇸)
+- ✅ 2001 - A Space Odyssey (🇺🇸 🇪🇺)
 - ✅ 300 (🇪🇺 🇺🇸)
 - ✅ (The) 40-Year-Old Virgin (🇺🇸)
 
-## A (12/26)
+## A (20/26)
 
 - ✅ Accepted
 - ✅ (The) Adventures of Robin Hood (1938)
@@ -27,28 +30,28 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ Alexander Revisited
 - ⬜ Alice Cooper - Live at Montreux 2005
 - ✅ Alpha Dog
-- ⬜ (The) Amateurs
-- ⬜ American Gangster
+- ✅ (The) Amateurs
+- ✅ American Gangster
 - ⬜ American Me
-- ✅ An American Werewolf in London
+- ✅ An American Werewolf in London (🇪🇺)
 - ✅ Anchorman - The Legend of Ron Burgundy
 - ✅ Animal House
 - ✅ (The) Ant Bully
 - ✅ Apollo 13 (🇪🇺 🇺🇸)
 - ⬜ Apples & Oranges
-- ⬜ Appleseed Ex Machina
+- ✅ Appleseed Ex Machina
 - ⬜ Aquarium Impressions
-- ⬜ (The) Architect
-- ⬜ Arctic Tale
+- ✅ (The) Architect
+- ✅ Arctic Tale (🇺🇸)
 - ✅ Army of Darkness
-- ⬜ (The) Assassination of Jesse James by the Coward Robert Ford
+- ✅ (The) Assassination of Jesse James by the Coward Robert Ford
 - ✅ Assault on Precinct 13
 - ⬜ ATL
-- ⬜ Atonement
+- ✅ Atonement
 - ⬜ August Rush
-- ⬜ (The) Aviator
+- ✅ (The) Aviator (🇺🇸)
 
-## B (23/42)
+## B (28/42)
 
 - ✅ Babel
 - ✅ Backdraft
@@ -68,24 +71,24 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ Bikini Destinations: Hawaii
 - ⬜ Bikini Destinations: Lake Tahoe
 - ⬜ Bikini Destinations: Mexico
-- ⬜ Billy Madison
+- ✅ Billy Madison
 - ⬜ Birthrite
 - ⬜ Black Christmas
 - ✅ Black Rain (🇪🇺)
 - ✅ Black Snake Moan
 - ✅ Blade Runner (🇪🇺 🇺🇸)
-- ⬜ Blades of Glory
+- ✅ Blades of Glory (🇪🇺)
 - ✅ Blazing Saddles (🇺🇸)
 - ✅ Blood Diamond (🇺🇸)
 - ✅ (The) Bone Collector
-- ⬜ Bonnie and Clyde
+- ✅ Bonnie and Clyde (🇺🇸)
 - ✅ Born on the Fourth of July (🇪🇺)
 - ✅ (The) Bourne Identity (🇪🇺 🇺🇸)
 - ✅ (The) Bourne Supremacy (🇪🇺 🇺🇸)
 - ✅ (The) Bourne Ultimatum (🇺🇸)
-- ⬜ Brave One, the
+- ✅ Brave One, the
 - ✅ Breach (🇺🇸)
-- ⬜ (The) Breakfast Club
+- ✅ (The) Breakfast Club (🇺🇸)
 - ✅ (The) Break-Up
 - ✅ Brokeback Mountain (🇺🇸)
 - ⬜ Bruce Almighty
@@ -93,10 +96,10 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ Bulletproof
 - ✅ Bullitt (🇺🇸)
 
-## C (13/24)
+## C (15/24)
 
 - ✅ Caddyshack
-- ⬜ Carlito's Way
+- ✅ Carlito's Way
 - ✅ Carlito's Way: Rise To Power
 - ✅ Casablanca (🇺🇸)
 - ✅ Casino (🇺🇸)
@@ -115,19 +118,19 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ (A) Clockwork Orange
 - ⬜ Coming to America
 - ✅ Constantine (🇪🇺 🇬🇧)
-- ⬜ (The) Contract
+- ✅ (The) Contract
 - ✅ Corpse Bride
 - ✅ (The) Cowboys (🇪🇺)
 - ⬜ CREAM, Royal Albert Hall: London May 2-3-5-6 2005
 
-## D (19/34)
+## D (23/34)
 
 - ✅ Dante's Peak (🇪🇺)
-- ⬜ Darkman
-- ⬜ Dawn of the Dead
+- ✅ Darkman
+- ✅ Dawn of the Dead
 - ✅ Daylight (🇪🇺)
 - ✅ Dazed & Confused
-- ⬜ Dead Silence
+- ✅ Dead Silence
 - ⬜ Deadlands 2
 - ⬜ Deep Purple: Live at Montreux 2006
 - ✅ (The) Deer Hunter
@@ -136,7 +139,7 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ (The) Departed (🇪🇺)
 - ✅ Derailed
 - ⬜ Digital Video Essentials: HD Basics
-- ⬜ Digital Video Essentials HD (HD DVD + DVD Combo Disc)
+- ✅ Digital Video Essentials HD (HD DVD + DVD Combo Disc)
 - ✅ (The) Dirty Dozen
 - ⬜ Discoveries...America Music New England
 - ⬜ Discoveries...America Music Sunrise, Sunset
@@ -157,7 +160,7 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ (The) Dukes of Hazzard
 - ✅ Dune (1984)
 
-## E (8/13)
+## E (11/13)
 
 - ⬜ Eagles: Farewell 1 Tour - Live From Melbourne
 - ✅ Eastern Promises
@@ -167,13 +170,13 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ Enron: The Smartest Guys in the Room
 - ✅ Enter the Dragon
 - ✅ Erin Brockovich
-- ⬜ Eternal Sunshine of the Spotless Mind
-- ⬜ Evan Almighty
+- ✅ Eternal Sunshine of the Spotless Mind
+- ✅ Evan Almighty
 - ✅ Evening
 - ✅ Excalibur
-- ⬜ Eyes Wide Shut
+- ✅ Eyes Wide Shut
 
-## F (16/27)
+## F (17/27)
 
 - ✅ Face Off (🇺🇸)
 - ✅ Failure to Launch
@@ -185,7 +188,7 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ Field of Dreams
 - ⬜ Fireplace Impressions
 - ✅ Firewall
-- ⬜ Flags of Our Fathers
+- ✅ Flags of Our Fathers (🇺🇸)
 - ✅ Fletch
 - ⬜ For Love of the Game
 - ✅ Forbidden Planet
@@ -203,7 +206,7 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ (The) Fugitive (🇦🇺 🇪🇺)
 - ✅ Full Metal Jacket
 
-## G (6/16)
+## G (7/16)
 
 - ✅ Galapagos (🇺🇸)
 - ⬜ Galaxina
@@ -217,18 +220,18 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ Good Night, and Good Luck
 - ✅ (The) Good Shepherd (🇺🇸)
 - ✅ Goodfellas (🇪🇺)
-- ⬜ Gothika
+- ✅ Gothika
 - ✅ Grand Prix
 - ⬜ Guitarscape Planet
 - ⬜ Gustav Mahler: Symphony No. 2 Resurrection
 
-## H (18/34)
+## H (20/34)
 
 - ✅ Half Baked
 - ✅ Happy Feet (🇺🇸)
 - ✅ Happy Gilmore
 - ⬜ Harlem Globetrotters: A Gift for the Troops
-- ✅ Harry Potter and the Chamber of Secrets (🇩🇪 🇺🇸)
+- ✅ Harry Potter and the Chamber of Secrets (🇩🇪 🇺🇸 🇯🇵)
 - ✅ Harry Potter and the Goblet of Fire (🇬🇧 🇺🇸)
 - ✅ Harry Potter and the Order of the Phoenix (🇪🇺)
 - ✅ Harry Potter and the Prisoner of Azkaban (🇩🇪 🇺🇸)
@@ -244,8 +247,8 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ HDScape: HD Window - The Great Southwest DVD
 - ⬜ HDScape: Serenity - Southern Seas
 - ⬜ HDScape: Visions of the Sea
-- ⬜ Heart - Alive in Seattle
-- ⬜ (The) Heartbreak Kid
+- ✅ Heart - Alive in Seattle
+- ✅ (The) Heartbreak Kid
 - ✅ Heroes - Season 1
 - ✅ (The) Hitcher (🇬🇧)
 - ✅ Hollywoodland
@@ -259,39 +262,39 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ (The) Hurricane
 - ⬜ Hustle and Flow
 
-## I (6/10)
+## I (9/10)
 
-- ⬜ I Am Legend
+- ✅ I Am Legend
 - ✅ I Now Pronounce You Chuck & Larry
 - ✅ IMAX: Blue Planet (🇺🇸)
-- ⬜ In Good Company
+- ✅ In Good Company (🇺🇸)
 - ⬜ In the Valley of Elah
 - ✅ Inside Man (🇪🇺)
 - ✅ (The) Interpreter
 - ✅ Into the Wild
-- ⬜ (The) Invasion
+- ✅ (The) Invasion
 - ✅ (The) Italian Job
 
-## J (2/7)
+## J (4/7)
 
 - ⬜ Jailhouse Rock
 - ⬜ James Taylor: A Musicares Person of the Year Tribute
 - ✅ Jarhead (🇪🇺)
 - ⬜ Jazz Standards
-- ⬜ (The) Jerk
+- ✅ (The) Jerk
 - ✅ Jet Li's Fearless
-- ⬜ Justice League: The New Frontier
+- ✅ Justice League: The New Frontier
 
-## K (3/6)
+## K (5/6)
 
 - ✅ King Kong (🇪🇺)
-- ⬜ King of California
-- ⬜ (The) Kingdom
+- ✅ King of California
+- ✅ (The) Kingdom (🇺🇸)
 - ✅ Kiss Kiss Bang Bang (🇪🇺)
 - ✅ Knocked Up (🇪🇺)
 - ⬜ Kukahi: Keali i Reichel Live In Concert (2007)
 
-## L (12/25)
+## L (14/25)
 
 - ✅ Lady in the Water (🇪🇺)
 - ✅ (The) Lake House
@@ -300,10 +303,10 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ (The) Last Samurai
 - ✅ (The) Last Starfighter
 - ⬜ Led Zeppelin: The Song Remains the Same
-- ✅ Lethal Weapon
+- ✅ Lethal Weapon (🇪🇺)
 - ✅ Lethal Weapon 2 (🇺🇸)
 - ✅ Letters from Iwo Jima
-- ⬜ Liar Liar
+- ✅ Liar Liar
 - ✅ License to Wed (🇪🇺)
 - ⬜ Living Landscapes: California Redwoods
 - ⬜ Living Landscapes: Fall In New England
@@ -315,14 +318,14 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ Living Landscapes: Olympic Rainforest
 - ⬜ Living Landscapes: Sacred Canyons of the American Southwest
 - ⬜ Living Landscapes: The Worlds Most Beautiful Places
-- ⬜ (The) Lost City
+- ✅ (The) Lost City
 - ✅ Lost in Translation
 - ✅ Lucky Number Slevin
 
-## M (23/36)
+## M (28/36)
 
 - ✅ Mallrats
-- ✅ (The) Manchurian Candidate
+- ✅ (The) Manchurian Candidate (🇪🇺)
 - ⬜ Manilow Live!
 - ✅ March of the Penguins
 - ✅ (The) Matador
@@ -336,29 +339,29 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ Method Man: Live From The Sunset Strip
 - ✅ Miami Vice (🇪🇺 🇬🇧)
 - ✅ Michael Clayton
-- ⬜ Midnight Run
+- ✅ Midnight Run
 - ⬜ (A) Midsummer Night's Dream
-- ⬜ (A) Mighty Heart
+- ✅ (A) Mighty Heart
 - ✅ Million Dollar Baby (🇺🇸)
 - ✅ Mission: Impossible (🇪🇺)
 - ✅ Mission Impossible 2 (🇪🇺)
 - ✅ Mission Impossible III (🇪🇺)
-- ⬜ Mobsters
+- ✅ Mobsters
 - ✅ Monty Python's The Meaning of Life (🇺🇸)
-- ⬜ (The) Moody Blues: Lovely To See You Live
+- ✅ (The) Moody Blues: Lovely To See You Live
 - ⬜ Motorhead: Stage Fright
 - ⬜ Mozart - Die Zauberflote (The Magic Flute)
 - ✅ Mr. Bean's Holiday
 - ✅ (The) Mummy (🇫🇷)
 - ✅ (The) Mummy Returns (🇫🇷)
-- ⬜ Music and Lyrics
+- ✅ Music and Lyrics
 - ✅ Mutiny on the Bounty (1962)
 - ⬜ My Favorite Brunette / Son of Paleface
 - ⬜ Mysterious Aqua
 - ✅ Mystery Men
 - ⬜ Mystic Forests
 
-## N (7/14)
+## N (9/14)
 
 - ✅ Nacho Libre
 - ✅ National Geographic - Relentless Enemies (🇺🇸)
@@ -368,8 +371,8 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ New Orleans Concert - The Music Of America's Soul
 - ✅ Next
 - ✅ Nine Inch Nails Live - Beside You in Time
-- ⬜ Nip/Tuck - The Complete Fourth Season
-- ⬜ No Reservations
+- ✅ Nip/Tuck - The Complete Fourth Season
+- ✅ No Reservations
 - ✅ Norbit (🇪🇺)
 - ✅ Notting Hill
 - ⬜ (The) Nutty Professor
@@ -388,7 +391,7 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ Out for Justice
 - ✅ Out of Sight (🇪🇺)
 
-## P (10/19)
+## P (12/19)
 
 - ⬜ P2
 - ✅ Pans Labyrinth (🇺🇸)
@@ -403,39 +406,39 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ Pitch Black (Unrated)
 - ✅ Planet Earth - The Complete BBC Series (🇺🇸)
 - ⬜ Planet Earth (US Version)
-- ✅ (The) Polar Express (🇪🇺)
+- ✅ (The) Polar Express (🇪🇺 🇺🇸 🇫🇷)
 - ✅ Poseidon (🇪🇺)
 - ✅ Pride & Prejudice (🇪🇺 🇺🇸)
 - ⬜ P.S. I Love You
-- ⬜ Pulse
-- ⬜ Purple Rain
+- ✅ Pulse (🇺🇸)
+- ✅ Purple Rain (🇺🇸)
 
 ## Q (0/1)
 
 - ⬜ Queen: Rock Montreal & Live Aid
 
-## R (5/18)
+## R (9/18)
 
 - ⬜ R. Kelly: Live - The Light It Up Tour
 - ⬜ Rachmaninov: Piano Concertos Nos. 2 & 3
 - ⬜ Rain in the Mountains
 - ✅ Ray
-- ⬜ (The) Reaping
+- ✅ (The) Reaping
 - ✅ Red Dragon
 - ✅ Reds
-- ⬜ Return to House on Haunted Hill
+- ✅ Return to House on Haunted Hill
 - ⬜ Rio Bravo
 - ✅ (The) River
 - ⬜ Road to Rio/Road to Bali
 - ✅ (The) Road Warrior
 - ⬜ Rocky Mountain Steam Trains
-- ⬜ (A) Room with a View
+- ✅ (A) Room with a View (🇺🇸)
 - ⬜ Roy Orbison: Black & White Night
 - ⬜ Royal Space Force: Wings of Honneamise
-- ⬜ Rumor Has It...
+- ✅ Rumor Has It...
 - ⬜ (The) Rundown
 
-## S (29/52)
+## S (36/52)
 
 - ✅ Sahara
 - ⬜ Santana: Hymns for Peace - Live at Montreux 2004
@@ -451,9 +454,9 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ Seed of Chucky
 - ✅ Serenity (🇪🇺)
 - ✅ Shaun of the Dead (🇺🇸)
-- ⬜ (The) Shining
-- ✅ Shooter
-- ⬜ Shrek the Third
+- ✅ (The) Shining
+- ✅ Shooter (🇪🇺)
+- ✅ Shrek the Third (🇺🇸 🇪🇺)
 - ⬜ Shuttle Discovery
 - ⬜ Single-Handed Fly Rod Casting Using Spey Casting Techniques
 - ✅ (The) Skeleton Key (🇪🇺)
@@ -461,12 +464,12 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ Sleepy Hollow
 - ✅ Slither
 - ⬜ Smallville - The Complete Fifth Season
-- ⬜ Smallville - The Complete Sixth Season
-- ⬜ Smokey and the Bandit
+- ✅ Smallville - The Complete Sixth Season
+- ✅ Smokey and the Bandit
 - ✅ Smokin' Aces (🇺🇸)
 - ✅ Sneakers (🇺🇸)
-- ⬜ (The) Sopranos - Season 6, Part 1
-- ⬜ (The) Sopranos - Season 6, Part 2
+- ✅ (The) Sopranos - Season 6, Part 1
+- ✅ (The) Sopranos - Season 6, Part 2
 - ⬜ Space Cowboys
 - ⬜ Space or Dream of Life
 - ✅ Spartacus
@@ -475,22 +478,22 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ Spey Casting Instruction Volumes 1 & 2 Novice/ Intermediate
 - ✅ Spy Game
 - ⬜ Stained Glass Christmas With Heavenly Carols
-- ✅ Star Trek The Original Series - The Complete First Season (🇺🇸)
+- ✅ Star Trek The Original Series - The Complete First Season (🇺🇸 🇪🇺)
 - ✅ Stardust (🇺🇸)
 - ✅ (The) Sting
 - ⬜ Strauss: Die Fledermaus
 - ⬜ Streets of Fire
-- ⬜ Sublime
+- ✅ Sublime
 - ⬜ Sum of All Fears
 - ⬜ Sunrise Earth: American Sunrises Vol 1
 - ⬜ Sunrise Earth: America's Greatest Sunrises
-- ✅ Superman - The Movie (🇬🇧)
+- ✅ Superman - The Movie (🇬🇧 🇫🇷)
 - ✅ Superman II - The Richard Donner Cut
 - ✅ Superman Returns (🇪🇺)
-- ✅ Swordfish
+- ✅ Swordfish (🇪🇺)
 - ✅ Syriana (🇪🇺)
 
-## T (12/22)
+## T (17/22)
 
 - ⬜ Taking Lives
 - ✅ Talk to Me
@@ -499,20 +502,20 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ Terminator 3 - Rise of the Machines
 - ⬜ That's Entertainment!
 - ⬜ That's Entertainment 2
-- ⬜ That's Entertainment III
+- ✅ That's Entertainment III
 - ✅ (The) Thing (🇬🇧)
-- ⬜ Things we Lost in the Fire
-- ⬜ Timecop
+- ✅ Things we Lost in the Fire
+- ✅ Timecop
 - ✅ TMNT
-- ✅ Top Gun (🇺🇸)
-- ⬜ Toto: Live in Amsterdam
+- ✅ Top Gun (🇺🇸 🇪🇺)
+- ✅ Toto: Live in Amsterdam
 - ✅ Trading Places (🇺🇸)
 - ✅ Traffic
 - ✅ Training Day (🇪🇺)
 - ✅ Transformers (🇳🇱 🇺🇸)
 - ✅ Tremors (🇪🇺)
-- ✅ Troy (🇪🇺)
-- ⬜ Twilight Zone - The Movie
+- ✅ Troy (🇪🇺 🇩🇪)
+- ✅ Twilight Zone - The Movie
 - ✅ Twister
 
 ## U (6/10)
@@ -530,7 +533,7 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 
 ## V (2/7)
 
-- ✅ V for Vendetta (🇩🇪 🇪🇺)
+- ✅ V for Vendetta (🇩🇪 🇪🇺 🇫🇷)
 - ✅ Van Helsing (🇪🇺)
 - ⬜ Verdi: Il trovatore
 - ⬜ View From Space With Heavenly Music
@@ -538,13 +541,13 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ⬜ Vivaldi: The Four Seasons
 - ⬜ Volcanoscapes
 
-## W (10/20)
+## W (13/20)
 
 - ⬜ Waist Deep
 - ✅ (The) War
-- ⬜ (The) War Within
+- ✅ (The) War Within
 - ✅ (The) Warriors
-- ⬜ (The) Watcher
+- ✅ (The) Watcher
 - ✅ Waterworld
 - ⬜ (The) Way to Paradise
 - ⬜ We Are Marshall
@@ -552,7 +555,7 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 - ✅ (The) Wedding Date
 - ✅ What Dreams May Come (🇺🇸)
 - ⬜ White Noise
-- ⬜ White Noise 2
+- ✅ White Noise 2
 - ⬜ (The) Wicker Man
 - ⬜ (The) Wild Bunch
 - ✅ Willy Wonka & The Chocolate Factory
@@ -573,38 +576,60 @@ The flags show the regions whose discs have a key, where KEYDB.cfg names the reg
 
 ¹ KEYDB.cfg has one key named "Getaway", with no year or region: it could be either film, so neither is checked.
 
-## In KEYDB.cfg but not in the list (31)
+## In KEYDB.cfg but not in the list (53)
 
 Releases from outside the US, or titles the list does not have:
 
 - 20000 Streets under the Sky (UK)
+- ABBA: The Movie
+- Afro Samurai
 - Arizona Dream (EU)
+- Army in the Shadows
 - Basic Instinct (Studio Canal/FR)
+- Becoming Jane
+- Bronzes 3
 - CSI NY (GER)
+- Death Proof (DE)
 - Equilibrium (Jap)
 - Fantastic Four (EU)
 - Hero (DE)
+- Hotel Babylon (UK)
 - La Haine (EU)
+- La Môme
 - Le Laureat/The Graduate (Studio Canal/FR)
 - Le Pacte Des Loups/Brotherhood of the Wolf (Studio Canal/FR)
 - Le Transporteur (EU)
 - Le Transporteur 2 (EU)
 - Le Transporteur 3 (EU)
+- Leaving Las Vegas
 - Les 3 Jours Du Condor/3 Days of the Condor (Studio Canal/FR)
+- Mastering V6
+- Mulholland Drive
 - Oldboy (Jap)
 - Premonition (DE)
 - Prestige (EU)
 - Rambo I (FR/Studio Canal)
 - Rambo II (FR/Studio Canal)
 - Rambo III (FR/Studio Canal)
+- Ran
 - Resident Evil (DE)
+- Resident Evil: Extinction
 - Riko Tachibana: The SLAVED Rin Nonomiya (Jap)
+- Robin Hood - The Complete First Series
+- Serpico
 - Shinobi (Jap)
 - Silent Hill (EU)
+- Sterben für Anfänger
+- Terminator 2 (DE)
 - Terminator 2 Cinematic Release (Studio Canal/FR)
 - Terminator 2 Director's Cut (Studio Canal/FR)
+- The Brothers Grimm
 - The Fog 1980 (EU)
 - The Holiday (EU)
+- The Island
+- The Jackal
+- Tideland
+- Tomb Raider 2
 - Total Recall (FR)
 - Underworld (EU)
 - VOLT Star malgré lui (EU)
